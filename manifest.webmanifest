@@ -1,6 +1,6 @@
 {
-  "name": "2027 Lima's Family 제주 여행 지도",
-  "short_name": "제주 지도",
+  "name": "Travel Planner (ver. Jeju)",
+  "short_name": "Travel Planner",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fdf0dd",
